@@ -1,0 +1,4 @@
+omnis-core provides CMake targets:
+
+    find_package(omnis_core CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE omnis::core)

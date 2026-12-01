@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "omnis-core",
+  "version-semver": "0.1.0",
+  "description": "Omnis distributed tag-model C++23 core library",
+  "homepage": "https://github.com/Sergii-Rybin/omnis-core",
+  "license": null,
+  "dependencies": [
+    "drive-info",
+    "mm",
+    "overloaded",
+    "pulse",
+    "scnlib",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}
