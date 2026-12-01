@@ -14,7 +14,7 @@
     },
     "mm": {
       "baseline": "0.1.0",
-      "port-version": 0
+      "port-version": 1
     },
     "omnis-core": {
       "baseline": "0.1.0",
