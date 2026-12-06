@@ -3,7 +3,7 @@ vcpkg_check_linkage(ONLY_STATIC_LIBRARY)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/drive-info.git
-    REF 514e659fa0590f1b29c67ef738b5489cd99c76f0
+    REF 12a0ef248572dffc33038b9f55efb934dc18d960
     HEAD_REF master
 )
 
