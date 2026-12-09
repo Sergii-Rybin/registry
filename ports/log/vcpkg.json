@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "log",
+  "version-semver": "0.1.0",
+  "description": "Zero-dependency header-only C++23 logging library with thread-safe overridable sink.",
+  "homepage": "https://github.com/Sergii-Rybin/log",
+  "license": null,
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}

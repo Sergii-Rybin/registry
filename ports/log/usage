@@ -1,0 +1,8 @@
+The log port provides a zero-dependency header-only C++23 logging library
+(`#include <log/log.hpp>`, `namespace logging`) with a thread-safe overridable
+global sink, severity filtering, category-bound `Logger`, and RAII test guards.
+
+To use it, add the following to your CMakeLists.txt:
+
+    find_package(log CONFIG REQUIRED)
+    target_link_libraries(my-target PRIVATE log::log)
