@@ -1,6 +1,6 @@
-The contracts port provides a zero-dependency header-only C++23 contract
-enforcement library (`#include <contracts/contracts.hpp>`) with optional
-C++23 `std::stacktrace` support.
+The contracts port provides a header-only C++23 contract enforcement library
+(`#include <contracts/contracts.hpp>`) with automatic violation logging via
+`log::log` and optional C++23 `std::stacktrace` support.
 
 To use it, add the following to your CMakeLists.txt:
 

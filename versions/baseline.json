@@ -2,7 +2,7 @@
   "default": {
     "contracts": {
       "baseline": "0.1.0",
-      "port-version": 1
+      "port-version": 2
     },
     "cpp-bestpractices": {
       "baseline": "1.5.2",
