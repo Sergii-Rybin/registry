@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
   "name": "contracts",
   "version-semver": "0.1.0",
+  "port-version": 1,
   "description": "Zero-dependency header-only C++23 contract enforcement library with optional std::stacktrace support.",
   "homepage": "https://github.com/Sergii-Rybin/contracts",
   "license": null,

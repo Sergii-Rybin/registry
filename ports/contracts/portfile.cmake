@@ -4,7 +4,7 @@ set(VCPKG_BUILD_TYPE release)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/contracts.git
-    REF 3f0e95c7584b9a68c1af76246fa07c4f7502a841
+    REF e543d388f8ba3a98a3ef2205e987e95e56fb2ec0
     HEAD_REF master
 )
 
