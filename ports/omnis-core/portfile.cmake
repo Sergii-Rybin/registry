@@ -3,7 +3,7 @@ vcpkg_check_linkage(ONLY_STATIC_LIBRARY)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/omnis-core.git
-    REF 588dadb224da4fecbd4bae33b53e397044de31b2
+    REF 6f4cde4dc77d6dd73e6be855ec4b3960c2a8813b
     HEAD_REF master
 )
 
