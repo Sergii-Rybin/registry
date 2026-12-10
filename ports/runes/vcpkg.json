@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
   "name": "runes",
   "version": "0.1.0",
+  "port-version": 1,
   "description": "Modern C++23 library for pure string, string-like, lexical path, and hash utilities.",
   "homepage": "https://github.com/Sergii-Rybin/runes",
   "license": null,

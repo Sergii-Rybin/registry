@@ -1,7 +1,7 @@
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/runes.git
-    REF 9e82e0b4a5c704b466b8042b8c68360b96fc3bcf
+    REF 0521a79b49cb9bac1d43baef211a086b69fcbb0c
     HEAD_REF main
 )
 
@@ -15,7 +15,6 @@ vcpkg_cmake_configure(
     OPTIONS
         ${FEATURE_OPTIONS}
         -DRUNES_BUILD_TESTS=OFF
-        -DBUILD_TESTING=OFF
 )
 
 vcpkg_cmake_install()
