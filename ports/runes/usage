@@ -1,0 +1,11 @@
+The runes port provides a modern C++23 library for pure string, string-like,
+lexical path, and hash utilities (supporting both `#include <runes/runes.hpp>`
+and `import runes;`).
+
+To use it, add the following to your CMakeLists.txt:
+
+    find_package(runes CONFIG REQUIRED)
+    target_link_libraries(my-target PRIVATE runes::runes)
+
+Optional vcpkg features:
+    modules (enabled by default) - Build and install the C++23 module interface.
