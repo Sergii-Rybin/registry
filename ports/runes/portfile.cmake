@@ -1,7 +1,7 @@
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/runes.git
-    REF 0521a79b49cb9bac1d43baef211a086b69fcbb0c
+    REF 5b5ae7764361c229760cc25d5e1090a199b69946
     HEAD_REF main
 )
 

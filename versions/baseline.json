@@ -18,7 +18,7 @@
     },
     "log": {
       "baseline": "0.1.0",
-      "port-version": 0
+      "port-version": 1
     },
     "mm": {
       "baseline": "0.1.0",
@@ -38,7 +38,7 @@
     },
     "runes": {
       "baseline": "0.1.0",
-      "port-version": 1
+      "port-version": 2
     },
     "scnlib": {
       "baseline": "4.0.1",
