@@ -4,7 +4,7 @@ set(VCPKG_BUILD_TYPE release)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/log.git
-    REF f68db6387ecfcff742d02903d0f3de6adda156cc
+    REF 886c36f5283abd6ed9037771c80b96cdc16c96ae
     HEAD_REF master
 )
 
