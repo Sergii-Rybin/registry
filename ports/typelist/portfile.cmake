@@ -1,7 +1,7 @@
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/typelist.git
-    REF 25a6b403877a97197e281e90f4506fc210eb6d66
+    REF 31041cecb3a70376d7eef37a3d9452aa110a344e
     HEAD_REF master
 )
 

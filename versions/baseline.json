@@ -14,7 +14,7 @@
     },
     "drive-info": {
       "baseline": "0.1.0",
-      "port-version": 2
+      "port-version": 3
     },
     "log": {
       "baseline": "0.1.0",
@@ -50,7 +50,7 @@
     },
     "typelist": {
       "baseline": "1.0.0",
-      "port-version": 0
+      "port-version": 1
     }
   }
 }
