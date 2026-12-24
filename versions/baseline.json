@@ -2,7 +2,7 @@
   "default": {
     "contracts": {
       "baseline": "0.1.0",
-      "port-version": 2
+      "port-version": 3
     },
     "cpp-bestpractices": {
       "baseline": "1.5.2",
@@ -10,19 +10,19 @@
     },
     "docs-render": {
       "baseline": "1.1.0",
-      "port-version": 0
+      "port-version": 1
     },
     "drive-info": {
       "baseline": "0.1.0",
-      "port-version": 1
+      "port-version": 2
     },
     "log": {
       "baseline": "0.1.0",
-      "port-version": 2
+      "port-version": 3
     },
     "mm": {
       "baseline": "0.1.0",
-      "port-version": 1
+      "port-version": 2
     },
     "omnis-core": {
       "baseline": "0.1.0",
@@ -38,15 +38,15 @@
     },
     "runes": {
       "baseline": "0.1.0",
-      "port-version": 4
+      "port-version": 5
     },
     "scnlib": {
       "baseline": "4.0.1",
-      "port-version": 2
+      "port-version": 3
     },
     "subprocess": {
       "baseline": "1.0.0",
-      "port-version": 0
+      "port-version": 1
     },
     "typelist": {
       "baseline": "1.0.0",

@@ -1,16 +1,8 @@
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/subprocess.git
-    REF 7d24e9069b4c9252dd9254b76da94ebf9016fc2a
+    REF 9f76b99bbc0116c3ae12d014641daeb78b9d9f68
     HEAD_REF master
-)
-
-# CMake 4.4.5 (bundled by vcpkg) expects UUID f35a9ac6-8463-4d38-8eec-5d6008153e7d for `import std;`
-vcpkg_replace_string(
-    "${SOURCE_PATH}/CMakeLists.txt"
-    "451f2fe2-a8a2-47c3-bc32-94786d8fc91b"
-    "f35a9ac6-8463-4d38-8eec-5d6008153e7d"
-    IGNORE_UNCHANGED
 )
 
 vcpkg_check_features(OUT_FEATURE_OPTIONS FEATURE_OPTIONS

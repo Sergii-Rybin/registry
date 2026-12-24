@@ -34,7 +34,7 @@ Choose the matching template from existing ports in `ports/`:
    - Disable consumer-only options in `vcpkg_cmake_configure` (`-D<PROJ>_BUILD_TESTS=OFF`, `-D<PROJ>_BUILD_EXAMPLES=OFF`, `-D<PROJ>_BUILD_DOCS=OFF`, `-D<PROJ>_USE_BESTPRACTICES=OFF`).
    - Run `vcpkg_cmake_config_fixup(CONFIG_PATH lib/cmake/<port>)` and `file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include")`.
    - Ensure upstream `vcpkg.json` keeps `"dependencies": []` for zero-dependency libraries (dev/test deps go in `"features"`).
-   - For C++23 module ports (`import std;`), verify compatibility with vcpkg's bundled CMake (4.4.x) as well as CMake 4.5+; patch experimental UUID via `vcpkg_replace_string(... IGNORE_UNCHANGED)` if required.
+   - For C++23 module ports (`import std;`), require CMake >= 4.5 (bundled by vcpkg), which supports `import std;` natively without experimental UUIDs.
 
 2. **External header-only library** (reference: `ports/overloaded/`):
    - Set `set(VCPKG_BUILD_TYPE release)` at the top of `portfile.cmake`.

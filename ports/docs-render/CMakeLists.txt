@@ -1,10 +1,4 @@
-cmake_minimum_required(VERSION 4.4)
-
-if(CMAKE_VERSION VERSION_LESS 4.5)
-    # vcpkg currently bundles CMake 4.4.x, which gates `import std;` behind this UUID.
-    set(CMAKE_EXPERIMENTAL_CXX_IMPORT_STD "f35a9ac6-8463-4d38-8eec-5d6008153e7d")
-    set(CMAKE_CXX_MODULE_STD ON)
-endif()
+cmake_minimum_required(VERSION 4.5)
 
 project(docs-render VERSION 1.1.0 LANGUAGES CXX)
 

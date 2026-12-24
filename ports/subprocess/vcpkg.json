@@ -2,6 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
   "name": "subprocess",
   "version": "1.0.0",
+  "port-version": 1,
   "description": "Modern C++23 cross-platform subprocess library for Linux and Windows.",
   "homepage": "https://github.com/Sergii-Rybin/subprocess",
   "license": null,
