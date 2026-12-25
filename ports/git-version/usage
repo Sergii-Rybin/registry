@@ -1,0 +1,16 @@
+The git-version port provides a CMake helper function to embed the Git version
+string at build time and automatically rebuild only the version translation unit
+when .git metadata changes.
+
+Example usage in CMakeLists.txt:
+
+    find_package(git-version CONFIG REQUIRED)
+
+    git_version_add_library(my_version
+        HEADER "my_app/version.hpp"
+        NAMESPACE "my_app"
+        FUNCTION "appVersion"
+        FALLBACK "${PROJECT_VERSION}"
+    )
+
+    target_link_libraries(my_app PRIVATE my_version)

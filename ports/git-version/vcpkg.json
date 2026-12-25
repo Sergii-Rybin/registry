@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "git-version",
+  "version": "0.1.0",
+  "description": "CMake helper port that embeds the Git version string at build time and rebuilds automatically when .git metadata changes.",
+  "license": null,
+  "features": {
+    "skills": {
+      "description": "Install AI agent skill documentation for git-version."
+    }
+  }
+}

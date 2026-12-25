@@ -8,6 +8,7 @@ Personal [vcpkg](https://github.com/microsoft/vcpkg) git registry containing reu
 - **`contracts`** — Header-only C++23 contract enforcement library with logging via `log` and optional `std::stacktrace` support (`contracts::contracts`).
 - **`cpp-bestpractices`** — Composable CMake `INTERFACE` targets for compiler warnings (`lite`, `cpp-bestpractices`, `paranoid`, `werror`), STL `hardening`, and sanitizers (`asan`, `tsan`).
 - **`docs-render`** — Inja-powered host CLI tool and CMake helper for rendering documentation with live code snippets, JSON metadata, and verified executable outputs.
+- **`git-version`** — CMake helper port (`git_version_add_library`) that embeds the Git version string at build time and automatically rebuilds when `.git` metadata changes.
 - **`subprocess`** — Modern C++23 cross-platform subprocess library for Linux and Windows (header + C++23 module).
 - **`typelist`** — Canonical C++23 module typelist library with optional C++26 reflection variant (`typelist.reflect`).
 - **`pulse`** — Header-only C++23 compile-time type-routed signals library with optional C++26 static reflection layer (`pulse_meta.hpp`).
