@@ -3,7 +3,7 @@ vcpkg_check_linkage(ONLY_STATIC_LIBRARY)
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
     URL https://github.com/Sergii-Rybin/memory-mapping.git
-    REF 964f120f10acca7dcf57e23a61879cbe6f2fa7d8
+    REF 40b133d3b19cc318507774829e1f06f8a79f4e59
     HEAD_REF normalize
 )
 
