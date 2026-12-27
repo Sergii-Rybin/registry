@@ -17,6 +17,7 @@ Personal [vcpkg](https://github.com/microsoft/vcpkg) git registry containing reu
 - **`drive-info`** — Cross-platform C++23 library for drive discovery, partition UIDs, encryption, S.M.A.R.T., and hot-plug monitoring (`drive_info::drive_info`).
 - **`omnis-core`** — Distributed C++23 `tag-model` metadata core library shared by `omnis-cli` and `omnis-qt` (`omnis::core`).
 - **`runes`** — Modern C++23 library for pure string, string-like, lexical path, and hash utilities (`runes::runes`, header + C++23 module).
+- **`cli11-bash-complete`** — Header-only C++23 library that adds dynamic Bash tab completion to CLI11 applications (`cli11_bash_complete::cli11_bash_complete`).
 
 ## Usage
 

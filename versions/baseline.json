@@ -1,5 +1,9 @@
 {
   "default": {
+    "cli11-bash-complete": {
+      "baseline": "0.1.0",
+      "port-version": 0
+    },
     "contracts": {
       "baseline": "0.1.0",
       "port-version": 3

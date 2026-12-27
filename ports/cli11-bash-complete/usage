@@ -1,0 +1,4 @@
+The cli11-bash-complete port provides CMake targets:
+
+    find_package(cli11-bash-complete CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE cli11_bash_complete::cli11_bash_complete)

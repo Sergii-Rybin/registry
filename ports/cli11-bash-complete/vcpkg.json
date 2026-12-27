@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "cli11-bash-complete",
+  "version-semver": "0.1.0",
+  "description": "Header-only C++23 library that adds dynamic Bash tab completion to CLI11 applications.",
+  "homepage": "https://github.com/Sergii-Rybin/cli11-bash-complete",
+  "license": null,
+  "dependencies": [
+    "cli11",
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    }
+  ]
+}
