@@ -1,0 +1,8 @@
+The cpp26-compat port provides a zero-dependency header-only C++23 compatibility
+library (`#include <cpp26_compat/compat.hpp>`) with fallbacks for `Generator`,
+`ISpanStream`, `parseIso8601Utc`, and `MoveOnlyFunction`.
+
+To use it, add the following to your CMakeLists.txt:
+
+    find_package(cpp26-compat CONFIG REQUIRED)
+    target_link_libraries(my-target PRIVATE cpp26_compat::cpp26_compat)

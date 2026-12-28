@@ -4,6 +4,7 @@ Personal [vcpkg](https://github.com/microsoft/vcpkg) git registry containing reu
 
 ## Available Ports
 
+- **`cpp26-compat`** — Zero-dependency header-only C++23 compatibility shims for `Generator`, `ISpanStream`, `parseIso8601Utc`, and `MoveOnlyFunction` (`cpp26_compat::cpp26_compat`).
 - **`log`** — Zero-dependency header-only C++23 logging library with thread-safe overridable sink (`log::log`).
 - **`contracts`** — Zero-dependency header-only C++23 contract enforcement library with optional violation hook and `std::stacktrace` support (`contracts::contracts`).
 - **`cpp-bestpractices`** — Composable CMake `INTERFACE` targets for compiler warnings (`lite`, `cpp-bestpractices`, `paranoid`, `werror`), STL `hardening`, and sanitizers (`asan`, `tsan`).
