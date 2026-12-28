@@ -5,7 +5,7 @@ Personal [vcpkg](https://github.com/microsoft/vcpkg) git registry containing reu
 ## Available Ports
 
 - **`log`** — Zero-dependency header-only C++23 logging library with thread-safe overridable sink (`log::log`).
-- **`contracts`** — Header-only C++23 contract enforcement library with logging via `log` and optional `std::stacktrace` support (`contracts::contracts`).
+- **`contracts`** — Zero-dependency header-only C++23 contract enforcement library with optional violation hook and `std::stacktrace` support (`contracts::contracts`).
 - **`cpp-bestpractices`** — Composable CMake `INTERFACE` targets for compiler warnings (`lite`, `cpp-bestpractices`, `paranoid`, `werror`), STL `hardening`, and sanitizers (`asan`, `tsan`).
 - **`docs-render`** — Inja-powered host CLI tool and CMake helper for rendering documentation with live code snippets, JSON metadata, and verified executable outputs.
 - **`git-version`** — CMake helper port (`git_version_add_library`) that embeds the Git version string at build time and automatically rebuilds when `.git` metadata changes.
